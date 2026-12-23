@@ -16,9 +16,7 @@ public class Firstclass {
 		System.out.println(title);
 		
 		String url = driver.getCurrentUrl();
-		System.out.println(url);
-		
-		
+		System.out.println(url);	
 	}
 
 }
