@@ -12,6 +12,8 @@ public class Firstclass {
 		driver.get("https://www.youtube.com/");
 		driver.manage().window().maximize();
 
+		String title=driver.getTitle();
+		System.out.println(title);
 	}
 
 }
