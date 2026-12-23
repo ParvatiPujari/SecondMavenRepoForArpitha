@@ -9,7 +9,7 @@ public class Firstclass {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		WebDriver driver=WebDriverManager.chromedriver().create();
-		driver.get("https://www.youtube.com/");
+		driver.get("https://demo.automationtesting.in/Register.html");
 		driver.manage().window().maximize();
 
 		String title=driver.getTitle();
@@ -17,6 +17,8 @@ public class Firstclass {
 		
 		String url = driver.getCurrentUrl();
 		System.out.println(url);
+		
+		
 	}
 
 }
